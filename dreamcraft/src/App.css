@@ -1,0 +1,53 @@
+/* App.css */
+.app {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(180deg, #d0f1ff, #ffffff);
+  min-height: 100vh;
+  overflow: hidden;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.app.dark-mode {
+  background: linear-gradient(180deg, #1a1a2e, #16213e);
+  color: #fff;
+}
+
+.app.dark-mode button {
+  background: #2a2a4a;
+  color: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.app.dark-mode .world-canvas {
+  background: linear-gradient(180deg, #16213e, #1a1a2e);
+}
+
+.main-area {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding: 1rem 2rem;
+  gap: 1.5rem;
+  position: relative;
+  z-index: 1;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: #fff;
+  border-radius: 10px;
+  padding: 10px 15px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+body.night-mode {
+  background: linear-gradient(180deg, #001f3f, #003366);
+  color: white;
+}

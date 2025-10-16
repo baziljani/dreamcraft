@@ -1,0 +1,26 @@
+/* WorldCanvas.css */
+.world-canvas {
+    position: relative;
+    flex: 1;
+    height: 70vh;
+    min-width: 60vw;
+    background: linear-gradient(180deg, #b2fefa, #0ed2f7);
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    margin: 0 1rem;
+    cursor: default;
+    z-index: 1;
+}
+
+.world-object {
+    position: absolute;
+    font-size: 2.2rem;
+    user-select: none;
+    cursor: grab;
+    transition: transform 0.2s ease;
+}
+
+.world-object:active {
+    transform: scale(1.1);
+    cursor: grabbing;
+}
